@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "anthropic_api_key": "sk-ant-YOUR-KEY-HERE",
+
+    "gmail_address": "youremail@gmail.com",
+    "gmail_app_password": "xxxx xxxx xxxx xxxx",
+    "notify_email": "youremail@gmail.com",
+
+    "twilio_account_sid": "ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "twilio_auth_token": "your_twilio_auth_token",
+    "twilio_whatsapp_from": "+14155238886",
+    "notify_whatsapp": "+91XXXXXXXXXX",
+
+    "check_interval_hours": 6
+  },
+  "items": [
+    {
+      "name": "PS5 Slim Console",
+      "url": "https://direct.playstation.com/en-in/buy-consoles/playstation5-console",
+      "target_price": 45000,
+      "active": true,
+      "alert_once": false,
+      "last_price": null,
+      "last_checked": null
+    },
+    {
+      "name": "Sony WH-1000XM5 Headphones",
+      "url": "https://www.amazon.in/dp/B09XS7JWHH",
+      "target_price": 22000,
+      "active": true,
+      "alert_once": false,
+      "last_price": null,
+      "last_checked": null
+    }
+  ]
+}
